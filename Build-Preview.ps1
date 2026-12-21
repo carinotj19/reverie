@@ -17,6 +17,11 @@ try {
     Copy-Item -LiteralPath LICENSE,NOTICES.md,RELEASE-NOTES.md,notices -Destination $app -Recurse
     $assets = Get-Content obj\project.assets.json -Raw | ConvertFrom-Json
     $packages = $assets.project.restore.packagesPath
+    $cswinrt = $assets.libraries.PSObject.Properties.Value.path | Where-Object { $_ -like 'microsoft.windows.cswinrt/*' }
+    Copy-Item -LiteralPath (Join-Path $packages "$cswinrt/NOTICE.txt") -Destination "$app/notices/CsWinRT-NOTICE.txt"
+    if (Get-ChildItem -LiteralPath $app -Recurse -File | Where-Object { $_.Name -in 'Microsoft.Windows.SDK.NET.dll','WinRT.Runtime.dll','cswinrt.exe' -or $_.Extension -eq '.winmd' }) {
+        throw 'Unexpected SDK binary in preview'
+    }
     $packs = $assets.project.frameworks.PSObject.Properties.Value.downloadDependencies
     foreach ($pack in $packs | Where-Object name -Match '^Microsoft\.(NETCore|WindowsDesktop)\.App\.Runtime\.win-x64$') {
         $ver = $pack.version.TrimStart('[').Split(',')[0]

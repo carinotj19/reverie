@@ -102,12 +102,13 @@ sealed class Player(Action<Track> notify) : IDisposable
             Playback();
             if(info.Thumbnail==null)return;
             using var stream=await info.Thumbnail.OpenReadAsync();
-            if(id!=revision||stream.Size is 0 or > 8_388_608)return;
-            using var input=stream.AsStreamForRead();
-            using var data=new MemoryStream();
-            await input.CopyToAsync(data);
-            if(id!=revision)return;
-            data.Position=0;
+            var size=stream.Size;
+            if(id!=revision||size is 0 or > 8_388_608)return;
+            using var reader=new Windows.Storage.Streams.DataReader(stream);
+            if(await reader.LoadAsync((uint)size)!=size || id!=revision)return;
+            var bytes=new byte[(int)size];
+            reader.ReadBytes(bytes);
+            using var data=new MemoryStream(bytes,false);
             var bitmap=Preset.Decode(data,CoverLimit);
             notify(Now=Now with {Cover=bitmap,Accent=Preset.Sample(bitmap)});
         }
