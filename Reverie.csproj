@@ -10,7 +10,7 @@
     <Company>iMilky</Company>
     <Copyright>Copyright (c) 2026 iMilky</Copyright>
     <Version>0.1.0-alpha</Version>
-    <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <RuntimeIdentifiers>win-x64</RuntimeIdentifiers>
     <DefineConstants Condition="'$(ReveriePreview)' == 'true'">$(DefineConstants);REVERIE_PREVIEW</DefineConstants>
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>

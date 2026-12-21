@@ -1,6 +1,6 @@
 # Software notices
 
-Reverie © 2026 iMilky. The application source is licensed under [GNU GPL version 3 only](LICENSE). Third-party files retain their own terms.
+Reverie © 2026 iMilky. The application source is licensed under the [MIT License](LICENSE). Third-party files retain their own terms.
 
 - NAudio.Core and NAudio.Wasapi 2.2.1 by Mark Heath use the [MIT license](notices/NAudio.txt).
 - WinRT.Runtime uses the [C#/WinRT MIT license](notices/CsWinRT.txt).
