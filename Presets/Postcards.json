@@ -1,0 +1,19 @@
+{
+  "Version": 4,
+  "Font":"Georgia","Ink":"#FFEDCF","Accent":"#F3A9A3","Surface":"#664743","Radius":6,"Opacity":1,
+  "Styles": {"Paper":{"Font":"Georgia","Ink":"#493634","Accent":"#D18761","Surface":"#F7E7CC","Radius":4,"Opacity":1},"Sage":{"Font":"Segoe Print","Ink":"#B8D6BB","Accent":"#B8D6BB","Surface":"#253F35","Radius":6,"Opacity":1}},
+  "Items": [
+    {"Kind":"Text","X":0.063,"Y":0.147,"W":0.351,"H":0.126,"Caption":"Little things","Variant":"Italic","Group":"memo"},
+    {"Kind":"Text","X":0.082,"Y":0.308,"W":0.211,"H":0.071,"Input":"Date","StyleKey":"Sage","Group":"memo"},
+    {"Kind":"Shape","X":0.14,"Y":0.43,"W":0.287,"H":0.41,"Variant":"Default","Tone":"Surface","Angle":-7,"Group":"photos/left","StyleKey":"Paper"},
+    {"Kind":"Artwork","X":0.161,"Y":0.452,"W":0.247,"H":0.32,"Mask":"Rounded","Visible":false,"Angle":-7,"Group":"photos/left","StyleKey":"Paper"},
+    {"Kind":"Text","X":0.2,"Y":0.745,"W":0.15,"H":0.055,"Caption":"after dark","Variant":"Italic","Angle":-7,"StyleKey":"Paper","Group":"photos/left"},
+    {"Kind":"Shape","X":0.466,"Y":0.119,"W":0.351,"H":0.624,"Variant":"Default","Tone":"Surface","Angle":6,"Group":"photos/right","StyleKey":"Paper"},
+    {"Kind":"Artwork","X":0.487,"Y":0.148,"W":0.31,"H":0.488,"Mask":"Rounded","Visible":false,"CropX":0.34,"Angle":6,"Group":"photos/right","StyleKey":"Paper"},
+    {"Kind":"Text","X":0.522,"Y":0.635,"W":0.217,"H":0.065,"Caption":"dear tomorrow,","Variant":"Italic","Angle":6,"Group":"photos/right","StyleKey":"Paper"},
+    {"Kind":"Shape","X":0.756,"Y":0.556,"W":0.102,"H":0.19,"Variant":"Bloom","Tone":"Accent","Group":"photos/seal"},
+    {"Kind":"Shape","X":0.777,"Y":0.593,"W":0.061,"H":0.111,"Variant":"Star","Tone":"Ink","Group":"photos/seal"},
+    {"Kind":"Text","X":0.697,"Y":0.775,"W":0.235,"H":0.148,"Input":"Time","StyleKey":"Sage"},
+    {"Kind":"Shape","X":0.416,"Y":0.355,"W":0.075,"H":0.14,"Variant":"Star","Tone":"Accent","StyleKey":"Sage"}
+  ]
+}

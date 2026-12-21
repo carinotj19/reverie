@@ -1,0 +1,17 @@
+{
+  "Version": 4,
+  "Font":"Georgia","Ink":"#F7DDAC","Accent":"#E87843","Surface":"#312425","Radius":16,"Opacity":1,
+  "Styles": {"Paper":{"Font":"Consolas","Ink":"#402B26","Accent":"#DC5C32","Surface":"#F5D9A8","Radius":14,"Opacity":1},"Label":{"Font":"Consolas","Ink":"#FFEAC4","Accent":"#D78742","Surface":"#1D2020","Radius":14,"Opacity":1}},
+  "Items": [
+    {"Kind":"Shape","X":0.1,"Y":0.223,"W":0.8,"H":0.557,"Variant":"Default","Tone":"Surface","StyleKey":"Paper"},
+    {"Kind":"Shape","X":0.117,"Y":0.252,"W":0.765,"H":0.5,"Variant":"Default","Tone":"Surface"},
+    {"Kind":"Dial","X":0.148,"Y":0.309,"W":0.207,"H":0.383,"Variant":"Default","Group":"clock","StyleKey":"Paper"},
+    {"Kind":"Dial","X":0.646,"Y":0.309,"W":0.207,"H":0.383,"Variant":"Grooves","Group":"vinyl","StyleKey":"Label"},
+    {"Kind":"Text","X":0.71,"Y":0.438,"W":0.08,"H":0.04,"Caption":"33⅓","Group":"vinyl","StyleKey":"Label"},
+    {"Kind":"Text","X":0.382,"Y":0.316,"W":0.236,"H":0.109,"Caption":"Tape Club","Variant":"Italic","Group":"tape"},
+    {"Kind":"Shape","X":0.404,"Y":0.463,"W":0.192,"H":0.078,"Variant":"Stripes","Tone":"Accent","Thickness":3,"Gap":4,"Group":"tape"},
+    {"Kind":"Text","X":0.38,"Y":0.573,"W":0.24,"H":0.054,"Input":"Track","Group":"tape","StyleKey":"Label"},
+    {"Kind":"Text","X":0.393,"Y":0.64,"W":0.214,"H":0.04,"Input":"Artist","Group":"tape","Tone":"Accent","StyleKey":"Label"},
+    {"Kind":"Text","X":0.38,"Y":0.819,"W":0.24,"H":0.057,"Input":"Date","Tone":"Accent","StyleKey":"Label"}
+  ]
+}

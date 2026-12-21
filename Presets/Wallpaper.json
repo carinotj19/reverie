@@ -1,0 +1,15 @@
+﻿{
+  "Version": 1,
+  "Accent": "#FFCF92",
+  "Surface": "#1D232A",
+  "Ink": "#FFF9ED",
+  "Opacity": 0.72,
+  "Radius": 44,
+  "Font": "Segoe UI",
+  "Items": [
+    { "Kind": "Artwork", "Visible": false, "Mask": "Organic", "X": 0.32, "Y": 0.15, "W": 0.36, "H": 0.67 },
+    { "Kind": "Clock", "X": 0.05, "Y": 0.10, "W": 0.235, "H": 0.26 },
+    { "Kind": "Focus", "X": 0.80, "Y": 0.65, "W": 0.151, "H": 0.28 },
+    { "Kind": "Companion", "Visible": false, "X": 0.703, "Y": 0.70, "W": 0.092, "H": 0.23 }
+  ]
+}

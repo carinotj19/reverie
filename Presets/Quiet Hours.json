@@ -1,0 +1,13 @@
+{
+  "Version": 4,
+  "Font":"Segoe UI Light","Ink":"#F4F4F4","Accent":"#AEAFB2","Surface":"#424245","Radius":0,"Opacity":1,
+  "Styles": {},
+  "Items": [
+    {"Kind":"Text","X":0.056,"Y":0.59,"W":0.32,"H":0.23,"Input":"Time","Group":"time"},
+    {"Kind":"Shape","X":0.062,"Y":0.808,"W":0.308,"H":0.05,"Variant":"Default","Tone":"Surface","Group":"time"},
+    {"Kind":"Text","X":0.07,"Y":0.812,"W":0.147,"H":0.043,"Input":"Date","Group":"time"},
+    {"Kind":"Text","X":0.279,"Y":0.813,"W":0.082,"H":0.04,"Caption":"LOCAL","Group":"time","Tone":"Accent"},
+    {"Kind":"Dial","X":0.765,"Y":0.102,"W":0.135,"H":0.25,"Variant":"Ring","Input":"Day elapsed","Group":"day"},
+    {"Kind":"Text","X":0.803,"Y":0.2,"W":0.06,"H":0.05,"Caption":"24h","Group":"day"}
+  ]
+}
