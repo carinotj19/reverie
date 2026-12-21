@@ -1,6 +1,13 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
     <TargetFramework>net10.0-windows10.0.19041.0</TargetFramework>
+    <IncludeWindowsSDKRefFrameworkReferences>false</IncludeWindowsSDKRefFrameworkReferences>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <CsWinRTEmbedded>true</CsWinRTEmbedded>
+    <WindowsSdkPackageVersion>10.0.19041.57</WindowsSdkPackageVersion>
+    <CsWinRTWindowsMetadata>&quot;$(NuGetPackageRoot)\microsoft.windows.sdk.net.ref\$(WindowsSdkPackageVersion)\winmd&quot;</CsWinRTWindowsMetadata>
+    <CsWinRTIncludes>Windows.Media.Control;Windows.Media.MediaPlaybackType;Windows.Media.MediaPlaybackAutoRepeatMode;Windows.Storage.Streams.DataReader;Windows.Storage.Streams.IDataReader;Windows.Storage.Streams.ByteOrder;Windows.Storage.Streams.UnicodeEncoding;Windows.Storage.Streams.IBuffer;Windows.Storage.Streams.Buffer;Windows.Storage.Streams.IInputStream;Windows.Storage.Streams.IOutputStream;Windows.Storage.Streams.IRandomAccessStream;Windows.Storage.Streams.IContentTypeProvider;Windows.Storage.Streams.InputStreamOptions;Windows.Foundation</CsWinRTIncludes>
+    <CsWinRTExcludes>Windows.Foundation.PropertyType;Windows.Foundation.Diagnostics;Windows.Foundation.Embedded;Windows.Foundation.Numerics;Windows.Storage.Streams.IRandomAccessStreamReferenceStatics</CsWinRTExcludes>
     <OutputType>WinExe</OutputType>
     <UseWPF>true</UseWPF>
     <UseWindowsForms>true</UseWindowsForms>
@@ -16,8 +23,15 @@
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
   </PropertyGroup>
   <ItemGroup>
+    <PackageReference Include="Microsoft.Windows.CsWinRT" Version="2.3.1" PrivateAssets="all" ExcludeAssets="compile;runtime" />
     <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
     <Content Include="Presets\*.json" CopyToOutputDirectory="PreserveNewest"/>
   </ItemGroup>
+  <!-- The embedded Module.cs declares all Windows versions, overriding our minimum OS. -->
+  <Target Name="KeepWindowsVersion" BeforeTargets="CoreCompile">
+    <ItemGroup>
+      <Compile Remove="$(CsWinRTGeneratedFilesDir)Module.cs" />
+    </ItemGroup>
+  </Target>
 </Project>
 
