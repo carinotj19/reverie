@@ -59,4 +59,4 @@ See the [preview notes](RELEASE-NOTES.md) for limitations and removal instructio
 
 [Open an issue](https://github.com/carinotj19/reverie/issues) with reproduction steps, display scaling and Windows version. Discuss substantial changes with iMilky before opening a pull request. For security concerns, see [SECURITY.md](SECURITY.md).
 
-Maintained by **iMilky**. [GPL-3.0-only](LICENSE) · [Third-party notices](NOTICES.md)
+Maintained by **iMilky**. [MIT](LICENSE) · [Third-party notices](NOTICES.md)
